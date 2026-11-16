@@ -1,9 +1,9 @@
 export default function Loading() {
   return (
-    <p className="flex flex-col text-lg justify-center font-barlow gap-2 items-center text-neutral-400 p-4">
+    <p className="flex flex-col text-sm justify-center font-rubik gap-2 items-center text-red-700 p-4">
       <svg
         aria-hidden="true"
-        className="inline w-12 h-12 text-red-950 animate-spin fill-red-900"
+        className="inline w-12 h-12 text-red-300 animate-spin fill-red-700"
         viewBox="0 0 100 101"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
