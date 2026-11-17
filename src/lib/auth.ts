@@ -200,12 +200,13 @@ const authConfig = {
     authorized({ auth, request }) {
       const { pathname, search } = request.nextUrl;
       const isSignInPage = pathname.startsWith("/sign-in");
+      const isLandingPage = pathname == "/";
 
       if (isSignInPage && auth?.user) {
-        return NextResponse.redirect(new URL("/", request.nextUrl));
+        return NextResponse.redirect(new URL("/home", request.nextUrl));
       }
 
-      if (!auth?.user && !isSignInPage) {
+      if (!auth?.user && !isSignInPage && !isLandingPage) {
         const signInUrl = new URL("/sign-in", request.nextUrl);
         signInUrl.searchParams.set("callbackUrl", `${pathname}${search}`);
         return NextResponse.redirect(signInUrl);
