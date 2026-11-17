@@ -1,10 +1,10 @@
 "use client";
-import { Check, Filter, Plus } from "lucide-react";
-import { Dispatch, SetStateAction, useState } from "react";
-import CreateTaskForm from "./create-task-form";
 import FilterTasks from "./filter-tasks";
+import CreateTaskForm from "./create-task-form";
 import type { Tag } from "@/core/domain/models";
 import { commonFilters } from "@/utils/filters";
+import { Check, Filter, Plus } from "lucide-react";
+import { Dispatch, SetStateAction, useState } from "react";
 
 interface TaskTopChildrenProps {
   isFilterExpanded: boolean;
@@ -61,7 +61,6 @@ export default function TaskTopBar({
         <h1 className="mt-1 font-space text-3xl text-neutral-300">
           List your tasks here!
         </h1>
-        <p></p>
       </div>
       <div
         className={`flex flex-col sm:flex-row w-full p-3 ${isFilterExpanded ? "mb-3" : "mb-6"} rounded-sm border border-neutral-800 bg-neutral-900/20 gap-2 justify-between`}
